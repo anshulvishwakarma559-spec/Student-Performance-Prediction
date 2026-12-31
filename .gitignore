@@ -1,0 +1,6 @@
+venv/
+test_env/
+__pycache__/
+*.pyc
+feedback_data.csv
+.vscode/
