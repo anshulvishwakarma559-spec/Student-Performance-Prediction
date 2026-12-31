@@ -1,5 +1,7 @@
 # Student Performance Prediction System
+## 🚀 Live Demo
 
+[Click Here to Open Student Performance Prediction System](https://student-performance-prediction-nrbdci8o2twrvad8fp9a5u.streamlit.app/)
 ## Project Overview
 Student Performance Prediction System is a Machine Learning-based web application that predicts students' final academic grades using their academic and personal information.
 
